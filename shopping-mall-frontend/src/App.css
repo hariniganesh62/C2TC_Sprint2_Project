@@ -1,0 +1,121 @@
+/* Overall page styling */
+body {
+  background: linear-gradient(to right, #eef2f3, #8e9eab);
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Dashboard container */
+.dashboard-container {
+  max-width: 900px;
+  margin: 50px auto;
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.dashboard-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #2d3436;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* Form container */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: #f7f9fc;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Input fields */
+input[type="text"],
+input[type="email"],
+input[type="number"] {
+  padding: 12px;
+  font-size: 1rem;
+  border: 2px solid #dcdde1;
+  border-radius: 10px;
+  transition: all 0.3s ease-in-out;
+}
+
+input:focus {
+  border-color: #0984e3;
+  outline: none;
+  box-shadow: 0 0 5px rgba(9, 132, 227, 0.5);
+}
+
+/* Buttons */
+button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  color: white;
+  font-weight: 600;
+}
+
+button.add {
+  background-color: #00b894;
+}
+
+button.update {
+  background-color: #0984e3;
+}
+
+button.delete {
+  background-color: #d63031;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  font-size: 0.95rem;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #dfe6e9;
+}
+
+th {
+  background-color: #0984e3;
+  color: white;
+  text-transform: uppercase;
+}
+
+tr:hover {
+  background-color: #f1f2f6;
+  transition: 0.3s ease;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .dashboard-container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
